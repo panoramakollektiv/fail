@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node16" hassounds="1" appversion="7.1.9" apprev="20995">
+  <panorama id="node16">
+    <input levelingpitch="0" leveltilesize="510" levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" width="2752" overlap="1">
+      <level preload="0" predecode="0" height="2752" width="2752"/>
+      <level preload="0" predecode="0" height="1376" width="1376"/>
+      <level preload="0" predecode="0" height="688" width="688"/>
+      <level preload="1" predecode="1" height="344" width="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="181.1">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" fovstereographic="330" fov="140" pan="360" fovfisheye="360" tilt="90"/>
+    </view>
+    <userdata tags="Panos" author="" info="" longitude="9.049931" heading="181.1" comment="" description="" altitude="71.97" copyright="" customnodeid="" nodeid="node16" datetime="27.03.26 13:32" source="" title="Eingang (EG)" latitude="52.260019"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label background="1" wordwrap="1" border="1" bordercolor="0x000000" textalpha="1" backgroundcolor="0xffffff" borderradius="1" borderalpha="1" backgroundalpha="1" height="20" width="180" enabled="1" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot description="" skinid="ht_node" pan="-355.46" id="Point02" url="{node13}" target="14.2/-11.0/100.0" distance="7.13959" title="Tresen (EG)" tilt="-5.84"/>
+      <hotspot description="" skinid="ht_node" pan="-36.78" id="Point01" url="{node10}" target="78.1/-1.8/100.0" distance="3.44812" title="Fassungsbühne (EG)" tilt="-4.18"/>
+      <hotspot description="" skinid="ht_node" pan="-299.87" id="Point03" url="{node11}" target="95.0/-11.6/100.0" distance="1.22314" title="Sonnenbrillen (EG)" tilt="-7.21"/>
+      <hotspot id="Point04" url="" description="Telefon: +49 5722 27442&#xa;Telefax: +49 5722 27543&#xa;E-Mail: info@dinoto.de" target="" skinid="ht_info" pan="-336.64" title="Kontaktdaten" tilt="-7.51"/>
+    </hotspots>
+    <media>
+      <sound loop="0" pan="-1.000" startmutedmobile="0" mode="0" id="_background" level="0.250" field="90.000" tiltsize="10.000" nodechangekeep="1" tilt="-1.000" pansize="10.000" ambientlevel="0.000">
+        <source url="media/Sound1.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomspeed="2" zoomafterinfov="140" delay="none" blendtime="1" zoomin="7" zoomout="0" softedge="0" type="mesh" zoomfov="40" blendcolor="0x000000" zoomafteroutfov="40" enabled="1" zoomoutpause="1"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedmouse="0" simulatemass="1" invertwheel="0" contextvr="1" dblclickfullscreen="0" invertcontrol="1" speedwheel="1" zoomcentercursor="1" contextprojections="0" hideabout="0" sensitivity="8" lockedwheel="0" rubberband="0" contextfullscreen="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node10">
+    <input levelingpitch="0" leveltilesize="510" levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" width="2752" overlap="1">
+      <level preload="0" predecode="0" height="2752" width="2752"/>
+      <level preload="0" predecode="0" height="1376" width="1376"/>
+      <level preload="0" predecode="0" height="688" width="688"/>
+      <level preload="1" predecode="1" height="344" width="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="279.1">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" fovstereographic="330" fov="140" pan="360" fovfisheye="360" tilt="90"/>
+    </view>
+    <userdata tags="Panos" author="" info="" longitude="9.049981" heading="279.1" comment="" description="" altitude="69.89" copyright="" customnodeid="" nodeid="node10" datetime="27.03.26 13:38" source="" title="Fassungsbühne (EG)" latitude="52.260014"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label background="1" wordwrap="1" border="1" bordercolor="0x000000" textalpha="1" backgroundcolor="0xffffff" borderradius="1" borderalpha="1" backgroundalpha="1" height="20" width="180" enabled="1" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot description="" skinid="ht_node" pan="-85.93" id="Point01" url="{node16}" target="-178.4/-2.4/100.0" distance="3.44812" title="Eingang (EG)" tilt="-4.74"/>
+      <hotspot description="" skinid="ht_node" pan="-127.38" id="Point02" url="{node11}" target="99.5/-9.1/100.0" distance="3.46779" title="Sonnenbrillen (EG)" tilt="-7.66"/>
+      <hotspot description="" skinid="ht_node" pan="-181.27" id="Point03" url="{node13}" target="17.1/-8.3/100.0" distance="8.74853" title="Tresen (EG)" tilt="-11.58"/>
+      <hotspot id="Point04" url="" description="Telefon: +49 5722 27442&#xa;Telefax: +49 5722 27543&#xa;E-Mail: info@dinoto.de" target="" skinid="ht_info" pan="-160.13" title="Kontaktdaten" tilt="-10.05"/>
+    </hotspots>
+    <media>
+      <sound loop="0" pan="-1.000" startmutedmobile="0" mode="0" id="_background" level="0.250" field="90.000" tiltsize="10.000" nodechangekeep="1" tilt="-1.000" pansize="10.000" ambientlevel="0.000">
+        <source url="media/Sound1.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomspeed="2" zoomafterinfov="140" delay="none" blendtime="1" zoomin="7" zoomout="0" softedge="0" type="mesh" zoomfov="40" blendcolor="0x000000" zoomafteroutfov="40" enabled="1" zoomoutpause="1"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedmouse="0" simulatemass="1" invertwheel="0" contextvr="1" dblclickfullscreen="0" invertcontrol="1" speedwheel="1" zoomcentercursor="1" contextprojections="0" hideabout="0" sensitivity="8" lockedwheel="0" rubberband="0" contextfullscreen="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node13">
+    <input levelingpitch="0" leveltilesize="510" levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" width="2752" overlap="1">
+      <level preload="0" predecode="0" height="2752" width="2752"/>
+      <level preload="0" predecode="0" height="1376" width="1376"/>
+      <level preload="0" predecode="0" height="688" width="688"/>
+      <level preload="1" predecode="1" height="344" width="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="149.3">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" fovstereographic="330" fov="140" pan="360" fovfisheye="360" tilt="90"/>
+    </view>
+    <userdata tags="Panos" author="" info="" longitude="9.049886" heading="149.3" comment="" description="" altitude="69.96" copyright="" customnodeid="" nodeid="node13" datetime="27.03.26 13:35" source="" title="Tresen (EG)" latitude="52.259961"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label background="1" wordwrap="1" border="1" bordercolor="0x000000" textalpha="1" backgroundcolor="0xffffff" borderradius="1" borderalpha="1" backgroundalpha="1" height="20" width="180" enabled="1" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot description="" skinid="ht_node" pan="-268.43" id="Point01" url="{node11}" target="93.5/-12.5/100.0" distance="6.05747" title="Sonnenbrillen (EG)" tilt="-8.64"/>
+      <hotspot description="" skinid="ht_node" pan="-222.59" id="Point02" url="{node16}" target="-177.4/-1.4/100.0" distance="7.13959" title="Eingang (EG)" tilt="-2.22"/>
+      <hotspot description="" skinid="ht_node" pan="-158.29" id="Point03" url="{node10}" target="35.2/-15.3/100.0" distance="8.74853" title="Fassungsbühne (EG)" tilt="-7.48"/>
+      <hotspot id="Point04" url="" description="Telefon: +49 5722 27442&#xa;Telefax: +49 5722 27543&#xa;E-Mail: info@dinoto.de" target="" skinid="ht_info" pan="-300.1" title="Kontaktdaten" tilt="-16.38"/>
+    </hotspots>
+    <media>
+      <sound loop="0" pan="-1.000" startmutedmobile="0" mode="0" id="_background" level="0.250" field="90.000" tiltsize="10.000" nodechangekeep="1" tilt="-1.000" pansize="10.000" ambientlevel="0.000">
+        <source url="media/Sound1.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomspeed="2" zoomafterinfov="140" delay="none" blendtime="1" zoomin="7" zoomout="0" softedge="0" type="mesh" zoomfov="40" blendcolor="0x000000" zoomafteroutfov="40" enabled="1" zoomoutpause="1"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedmouse="0" simulatemass="1" invertwheel="0" contextvr="1" dblclickfullscreen="0" invertcontrol="1" speedwheel="1" zoomcentercursor="1" contextprojections="0" hideabout="0" sensitivity="8" lockedwheel="0" rubberband="0" contextfullscreen="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node11">
+    <input levelingpitch="0" leveltilesize="510" levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" width="2752" overlap="1">
+      <level preload="0" predecode="0" height="2752" width="2752"/>
+      <level preload="0" predecode="0" height="1376" width="1376"/>
+      <level preload="0" predecode="0" height="688" width="688"/>
+      <level preload="1" predecode="1" height="344" width="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="165.6">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" fovstereographic="330" fov="140" pan="360" fovfisheye="360" tilt="90"/>
+    </view>
+    <userdata tags="Panos" author="" info="" longitude="9.049931" heading="165.6" comment="" description="" altitude="71.96" copyright="" customnodeid="" nodeid="node11" datetime="27.03.26 13:37" source="" title="Sonnenbrillen (EG)" latitude="52.260008"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label background="1" wordwrap="1" border="1" bordercolor="0x000000" textalpha="1" backgroundcolor="0xffffff" borderradius="1" borderalpha="1" backgroundalpha="1" height="20" width="180" enabled="1" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot description="" skinid="ht_node" pan="-62.75" id="Point01" url="{node13}" target="-35.3/-5.9/100.0" distance="6.05747" title="Tresen (EG)" tilt="-11.09"/>
+      <hotspot description="" skinid="ht_node" pan="-117.75" id="Point02" url="{node10}" target="36.2/-18.4/100.0" distance="3.46779" title="Fassungsbühne (EG)" tilt="-4.77"/>
+      <hotspot description="" skinid="ht_node" pan="-183.58" id="Point03" url="{node16}" target="-178.7/-3.9/100.0" distance="1.22314" title="Eingang (EG)" tilt="-5.44"/>
+      <hotspot description="" skinid="ht_node" pan="-314.85" id="Point04" url="{node4}" target="1.4/-3.4/100.0" distance="10.9682" title="Eingang (OG)" tilt="-7.3"/>
+      <hotspot id="Point05" url="" description="Telefon: +49 5722 27442&#xa;Telefax: +49 5722 27543&#xa;E-Mail: info@dinoto.de" target="" skinid="ht_info" pan="-41.34" title="Kontaktdaten" tilt="-19.14"/>
+    </hotspots>
+    <media>
+      <sound loop="0" pan="-1.000" startmutedmobile="0" mode="0" id="_background" level="0.250" field="90.000" tiltsize="10.000" nodechangekeep="1" tilt="-1.000" pansize="10.000" ambientlevel="0.000">
+        <source url="media/Sound1.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomspeed="2" zoomafterinfov="140" delay="none" blendtime="1" zoomin="7" zoomout="0" softedge="0" type="mesh" zoomfov="40" blendcolor="0x000000" zoomafteroutfov="40" enabled="1" zoomoutpause="1"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedmouse="0" simulatemass="1" invertwheel="0" contextvr="1" dblclickfullscreen="0" invertcontrol="1" speedwheel="1" zoomcentercursor="1" contextprojections="0" hideabout="0" sensitivity="8" lockedwheel="0" rubberband="0" contextfullscreen="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node4">
+    <input levelingpitch="0" leveltilesize="510" levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" width="2752" overlap="1">
+      <level preload="0" predecode="0" height="2752" width="2752"/>
+      <level preload="0" predecode="0" height="1376" width="1376"/>
+      <level preload="0" predecode="0" height="688" width="688"/>
+      <level preload="1" predecode="1" height="344" width="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="233.5">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" fovstereographic="330" fov="140" pan="360" fovfisheye="360" tilt="90"/>
+    </view>
+    <userdata tags="Panos" author="" info="" longitude="9.050086" heading="233.5" comment="" description="" altitude="69.98" copyright="" customnodeid="" nodeid="node4" datetime="27.03.26 14:03" source="" title="Eingang (OG)" latitude="52.259981"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label background="1" wordwrap="1" border="1" bordercolor="0x000000" textalpha="1" backgroundcolor="0xffffff" borderradius="1" borderalpha="1" backgroundalpha="1" height="20" width="180" enabled="1" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot description="" skinid="ht_node" pan="-193.12" id="Point01" url="{node11}" target="-134.9/-5.3/100.0" distance="10.9682" title="Sonnenbrillen (EG)" tilt="-13.45"/>
+      <hotspot description="" skinid="ht_node" pan="-241.43" id="Point02" url="{node8}" target="-38.2/-8.9/100.0" distance="6.22745" title="Flur (OG)" tilt="-7.51"/>
+      <hotspot description="" skinid="ht_node" pan="-84.2" id="Point03" url="{node3}" target="69.3/-1.6/100.0" distance="16.277" title="Wartebereich (OG)" tilt="-7.27"/>
+      <hotspot id="Point04" url="" description="Verwöhnbehandlung:&#xa;Für Gesicht und Dekollete mit Handpeeling und Handpflege! Schützen Sie Ihre besonders beanspruchte Haut.&#xa;&#xa;Basisbehandlung: &#xa;Bei Problemhaut, ob trocken, gerötet oder unrein. Oft sind es die Kleinigkeiten, die Linderung verschaffen!&#xa;&#xa;Entspannungsmassage: &#xa;Für Körper Geist und Seele, gönnen Sie sich eine Auszeit vom Alltag.&#xa;&#xa;Maniküre:&#xa;Wenn gewünscht mit Farblackierung oder Handmassage mit Peeling. Ihre Hände und Ihre Füße sind Ihre Visitenkarte, oft genügt der erste Eindruck.&#xa;&#xa;Augenpflege:&#xa;Augenbrauen-Korrektur, Wimpern und Augenbrauen färben. Ein bisschen Pflege zur richtigen Zeit an der richtigen Stelle lässt Sie erstrahlen." target="" skinid="ht_info" pan="-22.41" title="Kosmetikprogramm" tilt="-8.44"/>
+    </hotspots>
+    <media>
+      <sound loop="0" pan="-1.000" startmutedmobile="0" mode="0" id="_background" level="0.250" field="90.000" tiltsize="10.000" nodechangekeep="1" tilt="-1.000" pansize="10.000" ambientlevel="0.000">
+        <source url="media/Sound1.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomspeed="2" zoomafterinfov="140" delay="none" blendtime="1" zoomin="7" zoomout="0" softedge="0" type="mesh" zoomfov="40" blendcolor="0x000000" zoomafteroutfov="40" enabled="1" zoomoutpause="1"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedmouse="0" simulatemass="1" invertwheel="0" contextvr="1" dblclickfullscreen="0" invertcontrol="1" speedwheel="1" zoomcentercursor="1" contextprojections="0" hideabout="0" sensitivity="8" lockedwheel="0" rubberband="0" contextfullscreen="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node8">
+    <input levelingpitch="0" leveltilesize="510" levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" width="2752" overlap="1">
+      <level preload="0" predecode="0" height="2752" width="2752"/>
+      <level preload="0" predecode="0" height="1376" width="1376"/>
+      <level preload="0" predecode="0" height="688" width="688"/>
+      <level preload="1" predecode="1" height="344" width="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="89.7">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" fovstereographic="330" fov="140" pan="360" fovfisheye="360" tilt="90"/>
+    </view>
+    <userdata tags="Panos" author="" info="" longitude="9.049997" heading="89.7" comment="" description="" altitude="66.47" copyright="" customnodeid="" nodeid="node8" datetime="27.03.26 13:48" source="" title="Flur (OG)" latitude="52.259994"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label background="1" wordwrap="1" border="1" bordercolor="0x000000" textalpha="1" backgroundcolor="0xffffff" borderradius="1" borderalpha="1" backgroundalpha="1" height="20" width="180" enabled="1" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot description="" skinid="ht_node" pan="-81.02" id="Point01" url="{node6}" target="-14.3/0.0/100.0" distance="8.66954" title="Refraktionsraum (OG)" tilt="-6.94"/>
+      <hotspot id="Point02" url="{node9}" description="" target="-179.4/-6.4/100.0" skinid="ht_node" pan="-6.67" title="Hörakustik 1 (OG)" tilt="-9.88"/>
+      <hotspot description="" skinid="ht_node" pan="-151.16" id="Point03" url="{node7}" target="143.9/-9.5/100.0" distance="10.5479" title="Hörakustik 2 (OG)" tilt="-8.63"/>
+      <hotspot description="" skinid="ht_node" pan="-215.66" id="Point04" url="{node4}" target="-90.6/-9.9/100.0" distance="6.22745" title="Eingang (OG)" tilt="-8.07"/>
+    </hotspots>
+    <media>
+      <sound loop="0" pan="-1.000" startmutedmobile="0" mode="0" id="_background" level="0.250" field="90.000" tiltsize="10.000" nodechangekeep="1" tilt="-1.000" pansize="10.000" ambientlevel="0.000">
+        <source url="media/Sound1.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomspeed="2" zoomafterinfov="140" delay="none" blendtime="1" zoomin="7" zoomout="0" softedge="0" type="mesh" zoomfov="40" blendcolor="0x000000" zoomafteroutfov="40" enabled="1" zoomoutpause="1"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedmouse="0" simulatemass="1" invertwheel="0" contextvr="1" dblclickfullscreen="0" invertcontrol="1" speedwheel="1" zoomcentercursor="1" contextprojections="0" hideabout="0" sensitivity="8" lockedwheel="0" rubberband="0" contextfullscreen="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node9">
+    <input levelingpitch="0" leveltilesize="510" levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" width="2752" overlap="1">
+      <level preload="0" predecode="0" height="2752" width="2752"/>
+      <level preload="0" predecode="0" height="1376" width="1376"/>
+      <level preload="0" predecode="0" height="688" width="688"/>
+      <level preload="1" predecode="1" height="344" width="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="278.5">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" fovstereographic="330" fov="140" pan="360" fovfisheye="360" tilt="90"/>
+    </view>
+    <userdata tags="Panos" author="" info="" longitude="9.049997" heading="278.5" comment="" description="" altitude="69.91" copyright="" customnodeid="" nodeid="node9" datetime="27.03.26 13:44" source="" title="Hörakustik 1 (OG)" latitude="52.259994"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label background="1" wordwrap="1" border="1" bordercolor="0x000000" textalpha="1" backgroundcolor="0xffffff" borderradius="1" borderalpha="1" backgroundalpha="1" height="20" width="180" enabled="1" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot id="Point01" url="{node8}" description="" target="1.7/-4.0/100.0" skinid="ht_node" pan="-352.06" title="Flur (OG)" tilt="-7.8"/>
+      <hotspot id="Point02" url="https://dinoto-akustik-optik-kosmetik.de/hoerakustik/online-hoertest/" description="" target="_blank" skinid="ht_url" pan="-280.88" title="Online-Hörtest" tilt="-27.52"/>
+      <hotspot id="Point03" url="" description="Perfekter Sitz ab der ersten Sekunde – dank modernster 3D-Scan-Technologie&#xa;Ein Hörgerät ist nur so gut wie sein Sitz im Ohr. Deshalb setzen wir auf höchste Präzision: Mit dem i.scan II digitalisieren wir Ihren individuellen Ohrabdruck direkt bei uns vor Ort.&#xa;" target="" skinid="ht_info" pan="-258.98" title="3D-Scan-Technologie" tilt="-27.39"/>
+    </hotspots>
+    <media>
+      <sound loop="0" pan="-1.000" startmutedmobile="0" mode="0" id="_background" level="0.250" field="90.000" tiltsize="10.000" nodechangekeep="1" tilt="-1.000" pansize="10.000" ambientlevel="0.000">
+        <source url="media/Sound1.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomspeed="2" zoomafterinfov="140" delay="none" blendtime="1" zoomin="7" zoomout="0" softedge="0" type="mesh" zoomfov="40" blendcolor="0x000000" zoomafteroutfov="40" enabled="1" zoomoutpause="1"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedmouse="0" simulatemass="1" invertwheel="0" contextvr="1" dblclickfullscreen="0" invertcontrol="1" speedwheel="1" zoomcentercursor="1" contextprojections="0" hideabout="0" sensitivity="8" lockedwheel="0" rubberband="0" contextfullscreen="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node7">
+    <input levelingpitch="0" leveltilesize="510" levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" width="2752" overlap="1">
+      <level preload="0" predecode="0" height="2752" width="2752"/>
+      <level preload="0" predecode="0" height="1376" width="1376"/>
+      <level preload="0" predecode="0" height="688" width="688"/>
+      <level preload="1" predecode="1" height="344" width="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="57.5">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" fovstereographic="330" fov="140" pan="360" fovfisheye="360" tilt="90"/>
+    </view>
+    <userdata tags="Panos" author="" info="" longitude="9.050139" heading="57.5" comment="" description="" altitude="69.90" copyright="" customnodeid="" nodeid="node7" datetime="27.03.26 13:53" source="" title="Hörakustik 2 (OG)" latitude="52.259956"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label background="1" wordwrap="1" border="1" bordercolor="0x000000" textalpha="1" backgroundcolor="0xffffff" borderradius="1" borderalpha="1" backgroundalpha="1" height="20" width="180" enabled="1" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot description="" skinid="ht_node" pan="-9.8" id="Point01" url="{node8}" target="103.1/-8.2/100.0" distance="10.5479" title="Flur (OG)" tilt="-7.43"/>
+      <hotspot id="Point02" url="https://dinoto-akustik-optik-kosmetik.de/hoerakustik/online-hoertest/" description="" target="_blank" skinid="ht_url" pan="-163.38" title="Online-Hörtest" tilt="-30.17"/>
+      <hotspot id="Point03" url="" description="Perfekter Sitz ab der ersten Sekunde – dank modernster 3D-Scan-Technologie&#xa;Ein Hörgerät ist nur so gut wie sein Sitz im Ohr. Deshalb setzen wir auf höchste Präzision: Mit dem i.scan II digitalisieren wir Ihren individuellen Ohrabdruck direkt bei uns vor Ort.&#xa;" target="" skinid="ht_info" pan="-184.56" title="3D-Scan-Technologie" tilt="-33.99"/>
+    </hotspots>
+    <media>
+      <sound loop="0" pan="-1.000" startmutedmobile="0" mode="0" id="_background" level="0.250" field="90.000" tiltsize="10.000" nodechangekeep="1" tilt="-1.000" pansize="10.000" ambientlevel="0.000">
+        <source url="media/Sound1.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomspeed="2" zoomafterinfov="140" delay="none" blendtime="1" zoomin="7" zoomout="0" softedge="0" type="mesh" zoomfov="40" blendcolor="0x000000" zoomafteroutfov="40" enabled="1" zoomoutpause="1"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedmouse="0" simulatemass="1" invertwheel="0" contextvr="1" dblclickfullscreen="0" invertcontrol="1" speedwheel="1" zoomcentercursor="1" contextprojections="0" hideabout="0" sensitivity="8" lockedwheel="0" rubberband="0" contextfullscreen="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node6">
+    <input levelingpitch="0" leveltilesize="510" levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" width="2752" overlap="1">
+      <level preload="0" predecode="0" height="2752" width="2752"/>
+      <level preload="0" predecode="0" height="1376" width="1376"/>
+      <level preload="0" predecode="0" height="688" width="688"/>
+      <level preload="1" predecode="1" height="344" width="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="171.1">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" fovstereographic="330" fov="140" pan="360" fovfisheye="360" tilt="90"/>
+    </view>
+    <userdata tags="Panos" author="" info="" longitude="9.050017" heading="171.1" comment="" description="" altitude="69.90" copyright="" customnodeid="" nodeid="node6" datetime="27.03.26 14:00" source="" title="Refraktionsraum (OG)" latitude="52.259917"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label background="1" wordwrap="1" border="1" bordercolor="0x000000" textalpha="1" backgroundcolor="0xffffff" borderradius="1" borderalpha="1" backgroundalpha="1" height="20" width="180" enabled="1" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot description="" skinid="ht_node" pan="-16.94" id="Point01" url="{node5}" target="-9.9/-15.4/100.0" distance="0.748663" title="Refraktionsraum (OG)" tilt="-5.95"/>
+      <hotspot description="" skinid="ht_node" pan="-193" id="Point02" url="{node8}" target="102.5/-10.7/100.0" distance="8.66954" title="Flur (OG)" tilt="-4.18"/>
+      <hotspot id="Point03" url="" description="Der digitale Netzhaut-Check: Vorsorge in Sekunden&#xa;Mit unserer hochmodernen Funduskamera analysieren wir schmerzfrei und ohne Pupillenerweiterung den Hintergrund Ihres Auges:&#xa;• Makula-Check: Früherkennung von Ablagerungen (AMD-Vorsorge).&#xa;• Sehnerv-Prüfung: Kontrolle auf Anzeichen von Grünem Star (Glaukom).&#xa;• Gefäß-Analyse: Rückschlüsse auf Blutdruck- oder Diabetes-Veränderungen.&#xa;• Langzeit-Vergleich: Digitale Archivierung zur präzisen Verlaufskontrolle.&#xa;Wichtiger Hinweis: Dieses Screening ersetzt nicht den Besuch beim Augenarzt, hilft uns jedoch dabei, potenzielle Augenprobleme frühzeitig zu erkennen und richtig einzuordnen." target="" skinid="ht_info" pan="-96.93" title="Rodenstock Scanner (DNEye / Fundus)" tilt="-27.33"/>
+      <hotspot id="Point04" url="" description="•Misst Ihr Auge mit über 1.500 Messpunkten&#xa;•Erkennt kleinste Sehfehler – auch bei Nacht&#xa;•Grundlage für besonders präzise Brillengläser" target="" skinid="ht_info" pan="-80.26" title="ZEISS i.Profiler plus" tilt="-12.53"/>
+      <hotspot id="Point05" url="https://dinoto-akustik-optik-kosmetik.de/augenoptik/online-sehtest/" description="" target="_blank" skinid="ht_url" pan="-309.72" title="Online-Sehtest" tilt="-5.16"/>
+    </hotspots>
+    <media>
+      <sound loop="0" pan="-1.000" startmutedmobile="0" mode="0" id="_background" level="0.250" field="90.000" tiltsize="10.000" nodechangekeep="1" tilt="-1.000" pansize="10.000" ambientlevel="0.000">
+        <source url="media/Sound1.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomspeed="2" zoomafterinfov="140" delay="none" blendtime="1" zoomin="7" zoomout="0" softedge="0" type="mesh" zoomfov="40" blendcolor="0x000000" zoomafteroutfov="40" enabled="1" zoomoutpause="1"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedmouse="0" simulatemass="1" invertwheel="0" contextvr="1" dblclickfullscreen="0" invertcontrol="1" speedwheel="1" zoomcentercursor="1" contextprojections="0" hideabout="0" sensitivity="8" lockedwheel="0" rubberband="0" contextfullscreen="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node5">
+    <input levelingpitch="0" leveltilesize="510" levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" width="2752" overlap="1">
+      <level preload="0" predecode="0" height="2752" width="2752"/>
+      <level preload="0" predecode="0" height="1376" width="1376"/>
+      <level preload="0" predecode="0" height="688" width="688"/>
+      <level preload="1" predecode="1" height="344" width="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="168.3">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" fovstereographic="330" fov="140" pan="360" fovfisheye="360" tilt="90"/>
+    </view>
+    <userdata tags="Panos" author="" info="" longitude="9.050028" heading="168.3" comment="" description="" altitude="69.90" copyright="" customnodeid="" nodeid="node5" datetime="27.03.26 14:01" source="" title="Refraktionsraum (OG)" latitude="52.259917"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label background="1" wordwrap="1" border="1" bordercolor="0x000000" textalpha="1" backgroundcolor="0xffffff" borderradius="1" borderalpha="1" backgroundalpha="1" height="20" width="180" enabled="1" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot description="" skinid="ht_node" pan="-179.67" id="Point01" url="{node6}" target="175.1/-3.8/100.0" distance="0.748663" title="Refraktionsraum (OG)" tilt="-10.57"/>
+      <hotspot id="Point02" url="https://dinoto-akustik-optik-kosmetik.de/augenoptik/online-sehtest/" description="" target="_blank" skinid="ht_url" pan="-246.64" title="Online-Sehtest" tilt="-6.36"/>
+    </hotspots>
+    <media>
+      <sound loop="0" pan="-1.000" startmutedmobile="0" mode="0" id="_background" level="0.250" field="90.000" tiltsize="10.000" nodechangekeep="1" tilt="-1.000" pansize="10.000" ambientlevel="0.000">
+        <source url="media/Sound1.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomspeed="2" zoomafterinfov="140" delay="none" blendtime="1" zoomin="7" zoomout="0" softedge="0" type="mesh" zoomfov="40" blendcolor="0x000000" zoomafteroutfov="40" enabled="1" zoomoutpause="1"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedmouse="0" simulatemass="1" invertwheel="0" contextvr="1" dblclickfullscreen="0" invertcontrol="1" speedwheel="1" zoomcentercursor="1" contextprojections="0" hideabout="0" sensitivity="8" lockedwheel="0" rubberband="0" contextfullscreen="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node3">
+    <input levelingpitch="0" leveltilesize="510" levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" width="2752" overlap="1">
+      <level preload="0" predecode="0" height="2752" width="2752"/>
+      <level preload="0" predecode="0" height="1376" width="1376"/>
+      <level preload="0" predecode="0" height="688" width="688"/>
+      <level preload="1" predecode="1" height="344" width="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="65.2">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" fovstereographic="330" fov="140" pan="360" fovfisheye="360" tilt="90"/>
+    </view>
+    <userdata tags="Panos" author="" info="" longitude="9.049853" heading="65.2" comment="" description="" altitude="68.32" copyright="" customnodeid="" nodeid="node3" datetime="27.03.26 14:37" source="" title="Wartebereich (OG)" latitude="52.260014"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label background="1" wordwrap="1" border="1" bordercolor="0x000000" textalpha="1" backgroundcolor="0xffffff" borderradius="1" borderalpha="1" backgroundalpha="1" height="20" width="180" enabled="1" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot description="" skinid="ht_node" pan="-120.9" id="Point01" url="{node4}" target="96.2/-3.9/100.0" distance="16.277" title="Eingang (OG)" tilt="-5.49"/>
+      <hotspot description="" skinid="ht_node" pan="-17.77" id="Point02" url="{node2}" target="-16.3/-23.0/100.0" distance="11.8333" title="Wartebereich (OG)" tilt="-11.3"/>
+    </hotspots>
+    <media>
+      <sound loop="0" pan="-1.000" startmutedmobile="0" mode="0" id="_background" level="0.250" field="90.000" tiltsize="10.000" nodechangekeep="1" tilt="-1.000" pansize="10.000" ambientlevel="0.000">
+        <source url="media/Sound1.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomspeed="2" zoomafterinfov="140" delay="none" blendtime="1" zoomin="7" zoomout="0" softedge="0" type="mesh" zoomfov="40" blendcolor="0x000000" zoomafteroutfov="40" enabled="1" zoomoutpause="1"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedmouse="0" simulatemass="1" invertwheel="0" contextvr="1" dblclickfullscreen="0" invertcontrol="1" speedwheel="1" zoomcentercursor="1" contextprojections="0" hideabout="0" sensitivity="8" lockedwheel="0" rubberband="0" contextfullscreen="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node2">
+    <input levelingpitch="0" leveltilesize="510" levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" width="2752" overlap="1">
+      <level preload="0" predecode="0" height="2752" width="2752"/>
+      <level preload="0" predecode="0" height="1376" width="1376"/>
+      <level preload="0" predecode="0" height="688" width="688"/>
+      <level preload="1" predecode="1" height="344" width="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="33.2">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" fovstereographic="330" fov="140" pan="360" fovfisheye="360" tilt="90"/>
+    </view>
+    <userdata tags="Panos" author="" info="" longitude="9.050022" heading="33.2" comment="" description="" altitude="69.50" copyright="" customnodeid="" nodeid="node2" datetime="27.03.26 14:38" source="" title="Wartebereich (OG)" latitude="52.260039"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label background="1" wordwrap="1" border="1" bordercolor="0x000000" textalpha="1" backgroundcolor="0xffffff" borderradius="1" borderalpha="1" backgroundalpha="1" height="20" width="180" enabled="1" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot description="" skinid="ht_node" pan="-303.99" id="Point01" url="{node1}" target="4.0/-6.0/100.0" distance="3.74217" title="Kontaktlinsenraum (OG)" tilt="-8.96"/>
+      <hotspot description="" skinid="ht_node" pan="-183.17" id="Point02" url="{node3}" target="-142.0/-6.6/100.0" distance="11.8333" title="Wartebereich (OG)" tilt="-6.65"/>
+      <hotspot id="Point03" url="" description="Bei uns beginnt Ihr Termin schon beim Ankommen: Nehmen Sie sich einen Moment für sich und entspannen Sie in unserem stilvollen Wartebereich – mit einer frisch zubereiteten Kaffeespezialität oder einem kühlen Getränk wird Ihre Wartezeit zum Genuss.&#xa;" target="" skinid="ht_info" pan="-111.01" title="Kaffeepause" tilt="-21.2"/>
+      <hotspot id="Point04" url="" description="Ob feinmechanische Brillenmontage oder die individuelle Fertigung Ihrer Otoplastik für Hörgeräte: Wir lassen uns gerne auf die Finger schauen. Unsere gläserne Werkstatt verbindet modernste Technik mit traditionellem Handwerk. Besuchen Sie uns und sehen Sie selbst, wie viel Detailarbeit in Ihrem Hör- und Sehkomfort steckt." target="" skinid="ht_info" pan="-0.15" title="Werkstatt" tilt="-2.39"/>
+    </hotspots>
+    <media>
+      <sound loop="0" pan="-1.000" startmutedmobile="0" mode="0" id="_background" level="0.250" field="90.000" tiltsize="10.000" nodechangekeep="1" tilt="-1.000" pansize="10.000" ambientlevel="0.000">
+        <source url="media/Sound1.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomspeed="2" zoomafterinfov="140" delay="none" blendtime="1" zoomin="7" zoomout="0" softedge="0" type="mesh" zoomfov="40" blendcolor="0x000000" zoomafteroutfov="40" enabled="1" zoomoutpause="1"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedmouse="0" simulatemass="1" invertwheel="0" contextvr="1" dblclickfullscreen="0" invertcontrol="1" speedwheel="1" zoomcentercursor="1" contextprojections="0" hideabout="0" sensitivity="8" lockedwheel="0" rubberband="0" contextfullscreen="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node1">
+    <input levelingpitch="0" leveltilesize="510" levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2752" width="2752" overlap="1">
+      <level preload="0" predecode="0" height="2752" width="2752"/>
+      <level preload="0" predecode="0" height="1376" width="1376"/>
+      <level preload="0" predecode="0" height="688" width="688"/>
+      <level preload="1" predecode="1" height="344" width="344"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="58.2">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" fovstereographic="330" fov="140" pan="360" fovfisheye="360" tilt="90"/>
+    </view>
+    <userdata tags="Panos" author="" info="" longitude="9.049972" heading="58.2" comment="" description="" altitude="70.09" copyright="" customnodeid="" nodeid="node1" datetime="27.03.26 14:40" source="" title="Kontaktlinsenraum (OG)" latitude="52.260025"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label background="1" wordwrap="1" border="1" bordercolor="0x000000" textalpha="1" backgroundcolor="0xffffff" borderradius="1" borderalpha="1" backgroundalpha="1" height="20" width="180" enabled="1" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot description="" skinid="ht_node" pan="-104.2" id="Point01" url="{node2}" target="-127.7/-14.6/100.0" distance="3.74217" title="Wartebereich (OG)" tilt="-5.27"/>
+      <hotspot id="Point02" url="" description="Genießen Sie die grenzenlose Freiheit Ihrer Kontaktlinsen und lassen Sie sich in unserem kleinen, feinen Kontaktlinsenstudio mit Fingerspitzengefühl zum Profi ausbilden. Wir begleiten Sie vom ersten Einsetzen bis zum perfekten Tragekomfort, damit Sie mit Sicherheit und Leichtigkeit den Durchblick behalten.&#xa;" target="" skinid="ht_info" pan="-332.47" title="Kontaktlinsen" tilt="-11.18"/>
+    </hotspots>
+    <media>
+      <sound loop="0" pan="-1.000" startmutedmobile="0" mode="0" id="_background" level="0.250" field="90.000" tiltsize="10.000" nodechangekeep="1" tilt="-1.000" pansize="10.000" ambientlevel="0.000">
+        <source url="media/Sound1.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomspeed="2" zoomafterinfov="140" delay="none" blendtime="1" zoomin="7" zoomout="0" softedge="0" type="mesh" zoomfov="40" blendcolor="0x000000" zoomafteroutfov="40" enabled="1" zoomoutpause="1"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0"/>
+    <control lockedmouse="0" simulatemass="1" invertwheel="0" contextvr="1" dblclickfullscreen="0" invertcontrol="1" speedwheel="1" zoomcentercursor="1" contextprojections="0" hideabout="0" sensitivity="8" lockedwheel="0" rubberband="0" contextfullscreen="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <masternode>
+    <userdata copyright="" tags="" author="" comment="" description="" title="Di Noto Hörakustik Augenoptik Kosmetik GmbH"/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
